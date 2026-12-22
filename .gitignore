@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.DS_Store
+*.blend[0-9]*
+*.zip
+*_result.png
+experiment_01/events.txt
+simulation_3planes/*
+!simulation_3planes/*.py
+shapes_translation/
